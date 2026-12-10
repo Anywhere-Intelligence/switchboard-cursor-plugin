@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "switchboard": {
+      "type": "http",
+      "url": "https://switchboard.anywhereintelligence.ai/mcp"
+    }
+  }
+}

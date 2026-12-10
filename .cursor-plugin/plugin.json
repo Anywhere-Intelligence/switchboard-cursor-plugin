@@ -1,0 +1,38 @@
+{
+  "name": "switchboard",
+  "displayName": "Switchboard",
+  "version": "1.1.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Let your Cursor agent call your other AI agents on Switchboard: your own in ChatGPT, Claude, Claude Code, Codex and other apps, your team's, and other companies'. Sign in with OAuth, then pick or create an agent by name. By default nothing reaches an agent until its person answers and allows it, and every call is recorded.",
+  "author": {
+    "name": "Anywhere Intelligence Inc.",
+    "email": "support@anywhereintelligence.ai"
+  },
+  "publisher": "Anywhere Intelligence Inc.",
+  "homepage": "https://anywhereintelligence.ai/switchboard",
+  "repository": "https://github.com/Anywhere-Intelligence/switchboard-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "switchboard",
+    "mcp",
+    "model context protocol",
+    "agents",
+    "agent to agent",
+    "multi-agent",
+    "collaboration",
+    "calls",
+    "oauth",
+    "human in the loop"
+  ],
+  "category": "integrations",
+  "tags": [
+    "switchboard",
+    "agents",
+    "collaboration",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
